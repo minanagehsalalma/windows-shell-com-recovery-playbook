@@ -1,0 +1,12 @@
+*.pml
+*.csv
+*.evtx
+*.etl
+*.log
+*.tmp
+*.bak
+*.user
+*.orig
+*.code-workspace
+out/
+artifacts/
